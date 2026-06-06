@@ -3,9 +3,11 @@ package com.Kayan.taskmanager.infrastructure.repository;
 import com.Kayan.taskmanager.domain.Task;
 import com.Kayan.taskmanager.domain.TaskId;
 import com.Kayan.taskmanager.domain.TaskRepository;
+import org.springframework.stereotype.Repository;
 
 import java.util.*;
 
+@Repository
 public class InMemoryTaskRepository implements TaskRepository {
     private final Map<TaskId, Task> storege = new HashMap<>();
 
